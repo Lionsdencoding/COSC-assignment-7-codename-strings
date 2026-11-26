@@ -45,14 +45,22 @@ Good luck!
 # --- Your code starts here ---
 
 # 1. Get user input
+#this line will ask the user for their input on their first name.
 first_name = input("Enter your first name: ")
-
+#this line will then ask the user for an input on what their last name is.
+last_name = input("enter your last name: ")
+#this final line will then ask the user for their Y.O.B
+birth_year = input("enter your year of birth here: ")
 
 # 2. Generate the username
-
-
+Username = (first_name[:2] + last_name[:3] + birth_year[-2:]).lower()
+#this will make a username with the first two letters of the first_name, the first 3 of the last_name, and the last two digits
+#of the year of birth that was put down. Then all of it will become lowercase.
 # 3. Generate the email
-
-
+email = username + "@university.edu"
+#thiis line will grab the username generated from the previous line and then addon "@university.edu" to the end of it
 # 4. Print the output
-
+print(f"\n-- welcome, {first_name}{last_name}!---")
+print(f"your username is: {username}")
+print(f"your university email is: {email}")
+#these last lines will print the results from the previous lines.
