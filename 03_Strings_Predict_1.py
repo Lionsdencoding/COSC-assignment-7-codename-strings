@@ -13,6 +13,14 @@ Reasoning: Indexing starts at 0, so the character at index 1 is 'e'.
 """
 
 # Predict the output of each print statement below
+"""
+1. will print m
+2. will print g
+3. will print 1-3: yom
+4. will print 4-6: ing
+5. will print Grace Hopper
+6. will print 7 due to len counting the length of the school variable which is WYOMING
+"""
 
 # 1. Basic Indexing
 school = "Wyoming"
