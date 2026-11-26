@@ -25,14 +25,24 @@ print(f"Original after all methods: '{messy_string}'")
 Answer the following questions based on the output:
 
 1. What does the `.strip()` method do? Where does it remove whitespace from?
+   
+The '.strip()' method removes the white space left behind by spaces, tabs, and newlines from both the left and right ends of a string but not the sections inbetween lines.
 
 2. Does `.upper()` change the original `messy_string`? Why or why not?
    (Hint: Think about string immutability).
 
+the '.upper()' method doesn't change the python strings due to the strings in python not being able to modified after their creation.
+Instead '.upper()' returns a new string in uppercase leters while leaving the orignal alone
+
+
 3. What are the arguments for the `.replace()` method? What does it do?
+
+the arguments for the method are old which is the substring being targeted and new which replaces all instences of old with new
 
 4. Can you chain methods together? Try to predict what the following line would print,
    and then uncomment it and run the code to check your prediction.
+yes you can chain methods together. I predict that the next line will print cosc 1010 is awesome
+
 """
-# print(f"Chained: '{messy_string.strip().lower()}'")
+print(f"Chained: '{messy_string.strip().lower()}'")
 
